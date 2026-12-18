@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" role="img" aria-label="Amanda Sousa, Analista Financeira. Finanças, dados e IA.">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#150f24"/><stop offset="1" stop-color="#46307a"/></linearGradient>
+<linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d3bcff"/><stop offset="1" stop-color="#8a63d2"/></linearGradient>
+</defs>
+<style>
+text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
+.b{transform-box:fill-box;transform-origin:bottom;animation:g 1s ease-out backwards}
+@keyframes g{from{transform:scaleY(0)}}
+.l{stroke-dasharray:400;animation:l 1.6s 1s ease-out backwards}
+@keyframes l{from{stroke-dashoffset:400}}
+.d{animation:d 2s 2.4s ease-in-out infinite}
+@keyframes d{50%{r:9px;opacity:.55}}
+.t{opacity:0;animation:t 12s infinite}
+.t0{opacity:1}
+.t1{animation-delay:4s}.t2{animation-delay:8s}
+@keyframes t{0%{opacity:0;transform:translateY(10px)}4%,30%{opacity:1;transform:none}33.3%,100%{opacity:0;transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="900" height="250" rx="16" fill="url(#g)"/>
+<text x="48" y="112" font-size="54" font-weight="700" fill="#fff">Amanda Sousa</text>
+<g class="t t0"><text x="48" y="160" font-size="25" fill="#dccbff">Analista Financeira</text></g>
+<g class="t t1"><text x="48" y="160" font-size="25" fill="#dccbff">Orçado x realizado na prática</text></g>
+<g class="t t2"><text x="48" y="160" font-size="25" fill="#dccbff">Power BI, Excel e automação com IA</text></g>
+<text x="48" y="202" font-size="19" fill="#c3b3e0">Finanças + Dados + IA  ·  Rio de Janeiro</text>
+<rect class="b" style="animation-delay:0.00s" x="606" y="162" width="19" height="38" rx="4" fill="url(#p)"/>
+<rect class="b" style="animation-delay:0.12s" x="637" y="138" width="19" height="62" rx="4" fill="url(#p)"/>
+<rect class="b" style="animation-delay:0.24s" x="668" y="150" width="19" height="50" rx="4" fill="url(#p)"/>
+<rect class="b" style="animation-delay:0.36s" x="699" y="116" width="19" height="84" rx="4" fill="url(#p)"/>
+<rect class="b" style="animation-delay:0.48s" x="730" y="130" width="19" height="70" rx="4" fill="url(#p)"/>
+<rect class="b" style="animation-delay:0.60s" x="761" y="96" width="19" height="104" rx="4" fill="url(#p)"/>
+<rect class="b" style="animation-delay:0.72s" x="792" y="108" width="19" height="92" rx="4" fill="url(#p)"/>
+<rect class="b" style="animation-delay:0.84s" x="823" y="72" width="19" height="128" rx="4" fill="url(#p)"/>
+<line x1="596" y1="201" x2="852" y2="201" stroke="#fff" stroke-opacity=".35"/>
+<polyline class="l" points="615,144 646,120 677,132 708,98 739,112 770,78 801,90 832,54" fill="none" stroke="#f0e8ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="d" cx="832" cy="54" r="6" fill="#fff"/>
+</svg>
