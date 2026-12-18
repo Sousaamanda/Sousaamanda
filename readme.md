@@ -51,14 +51,14 @@ Entradas, saídas, valor realizado e saldo final em um só painel, com plano de 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TASY](https://img.shields.io/badge/ERP%20TASY-4a3b6b?style=for-the-badge)
 
-**Estudando agora:** Python para análise financeira (pandas, numpy, matplotlib), SQL, modelagem de dados e R.
+**Estudando agora:** Inteligência Artificial aplicada à automação de processos, Python para análise financeira (pandas, numpy, matplotlib), SQL, modelagem de dados e R.
 
 ## 🎓 Formação
 
 | Curso | Instituição | Situação |
 |---|---|---|
 | Ciência de Dados e Inteligência Artificial | Universidade Veiga de Almeida | Cursando |
-| MBA em Gestão Financeira e Controladoria | Descomplica Faculdade Digital | Cursando |
+| MBA em Gestão Financeira e Controladoria | Descomplica Faculdade Digital | 2025 |
 | Pós em Liderança e Gestão de Pessoas | Descomplica Faculdade Digital | 2024 |
 | Bacharelado em Administração | UniCarioca | 2021 |
 
